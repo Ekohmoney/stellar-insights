@@ -58,7 +58,7 @@ opentelemetry = { version = "0.20", features = ["trace", "rt-tokio"] }
 opentelemetry-otlp = { version = "0.13", features = ["grpc-tonic", "trace"] }
 tracing-opentelemetry = "0.21"
 dotenvy = "0.15"
-sha2 = "0.10"
+sha2 = "0.11"
 hex = "0.4"
 ndarray = "0.15"
 rand = "0.8"
